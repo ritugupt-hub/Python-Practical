@@ -1,1 +1,1 @@
-print("Version B")
+print("Resolved Version A & B")
